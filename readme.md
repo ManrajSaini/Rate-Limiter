@@ -38,6 +38,12 @@ Built as a focused engineering exercise covering concurrency, data structures, H
 | pro   | 100 req  | 10 req/s    |
 | admin | 1000 req | 100 req/s   |
 
+<img width="433" height="877" alt="image" src="https://github.com/user-attachments/assets/774bf668-26c2-4384-afbe-5522c6515b45" />
+
+<img width="593" height="195" alt="image" src="https://github.com/user-attachments/assets/49a87455-8a22-4d28-b1f3-d5338e5a4a55" />
+
+
+
 ### Response Headers
 Every response includes standard rate limit headers:
 ```
